@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation",
+  "description": "An empowering platform for She Can Foundation to connect, mentor, and elevate women, complete with contact submissions and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
